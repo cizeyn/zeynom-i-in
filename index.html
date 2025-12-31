@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>🎄 Mutlu Yıllar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+      text-align: center;
+      padding: 50px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    button {
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🎄 Mutlu Yıllar 🎄</h1>
+    <p>Bu site sadece sana özel 💖</p>
+    <button onclick="surpriz()">Sürprizi Aç 🎁</button>
+    <p id="mesaj" style="display:none; margin-top:20px;">
+      Yeni yılda da birlikte gülmek dileğiyle ✨
+    </p>
+  </div>
+
+  <script>
+    function surpriz() {
+      document.getElementById("mesaj").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
